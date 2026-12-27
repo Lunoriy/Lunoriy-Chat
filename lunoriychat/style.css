@@ -1,0 +1,124 @@
+/* The glass itself comes from the desktop (for example github.com/Lunoriy/liquid-glass). These are only the shapes on top of it. */
+:root { --accent-bg-color: #99cbff; --accent-fg-color: #0e1c2a; }
+window.chat { background-color: rgba(14,18,28,.20); color: #fff; font-size: 15px; border-radius: 15px; }
+window.chat.solid { background-color: #1b2130; }
+window.chat.maximized, window.chat.fullscreen { border-radius: 0; }
+.chat scrolledwindow, .chat viewport, .chat textview, .chat textview > text, .chat overlay-split-view, .chat widget.sidebar-pane, .chat .sidebar-pane, .chat .content-pane { background: none; box-shadow: none; border: none; color: #fff; }
+.chat undershoot, .chat overshoot { background: none; box-shadow: none; }
+.chat overlay-split-view.collapsed .sidebar-pane, .chat .sidebar-pane.background { background: rgba(18,23,36,.95); }
+.chat *:focus-visible { outline: none; }
+.chat button:focus-visible { outline: 2px solid rgba(255,255,255,.6); outline-offset: 1px; }
+.chat link, .chat label > link { color: #99cbff; }
+.chat selection { background: rgba(153,203,255,.38); color: #fff; }
+.dim { color: rgba(255,255,255,.68); } .small { font-size: 12.5px; }
+.bad { color: #ffa298; } .warn { color: #ffd48a; }
+.name, .title { font-weight: 600; } .huge { font-size: 28px; font-weight: 700; letter-spacing: -.6px; }
+
+.side { background: rgba(255,255,255,.045); box-shadow: inset -1px 0 0 rgba(255,255,255,.08); }
+.sidehead { padding: 12px 10px 8px 18px; } .brand { font-size: 18px; font-weight: 700; letter-spacing: -.4px; }
+.accounts { padding: 2px 10px 8px 10px; } .findbox { padding: 2px 12px 8px 12px; } .chats { padding: 0 10px 14px 10px; }
+.day { padding: 12px 10px 4px 10px; font-weight: 600; }
+.head { padding: 10px 12px; min-height: 40px; }
+
+button.line, button.model, button.model { background: none; border: none; box-shadow: none; border-radius: 15px; padding: 7px 10px; color: #fff; font-weight: 400; transition: background 160ms; }
+button.line:hover, button.model:hover { background: rgba(255,255,255,.10); } button.line.on { background: rgba(255,255,255,.17); }
+button.line.add { color: rgba(255,255,255,.68); } button.line.add:hover { color: #fff; }
+button.model { font-weight: 400; border-radius: 99px; padding: 6px 12px; min-height: 24px; margin-bottom: 0; }
+.level { color: rgba(255,255,255,.66); } .level.most { color: #d9a8ff; }
+.picker button.models { padding: 9px 12px; } .picker .level { font-weight: 600; font-size: 16px; color: #99cbff; } .picker .level.most { color: #d9a8ff; }
+.powerbox { padding: 2px 10px 10px 10px; } .ends { padding: 0 6px; } .listhead { padding: 4px 6px; }
+.power { border-radius: 99px; } .power:focus-visible { outline: none; }
+.tiny-text { font-size: 11.5px; } .strong { font-weight: 600; } .num { font-feature-settings: "tnum"; }
+.chat progressbar, .chat progressbar > trough { min-height: 6px; min-width: 40px; padding: 0; margin: 0; border: none; box-shadow: none; }
+.chat progressbar > trough { border-radius: 99px; background: rgba(255,255,255,.15); } .chat progressbar > trough > progress { min-height: 6px; border-radius: 99px; border: none; margin: 0; box-shadow: none; background: #99cbff; }
+.chat progressbar.warn > trough > progress { background: #ffd48a; } .chat progressbar.bad > trough > progress { background: #ffa298; }
+.face { border-radius: 99px; color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.20), inset 0 1px 0 rgba(255,255,255,.42); }
+.claude0 { background: linear-gradient(160deg, #e58d6c, #cb6443); } .claude1 { background: linear-gradient(160deg, #e6b155, #c3842a); } .claude2 { background: linear-gradient(160deg, #dd7f9f, #b5527a); } .claude3 { background: linear-gradient(160deg, #a98ade, #7a59b8); }
+.chatgpt0 { background: linear-gradient(160deg, #2bb18c, #0d8465); } .chatgpt1 { background: linear-gradient(160deg, #3a3f4c, #14171f); } .chatgpt2 { background: linear-gradient(160deg, #5b9cf0, #2f6cc4); } .chatgpt3 { background: linear-gradient(160deg, #8b80ee, #5c4fc4); }
+.group { padding: 6px 4px 1px 10px; }
+.plan { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 99px; background: rgba(255,255,255,.13); color: rgba(255,255,255,.85); }
+
+button.round, .round > button { min-width: 36px; min-height: 36px; padding: 0; border-radius: 99px; background: none; border: none; box-shadow: none; color: #fff; transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.round:hover, .round > button:hover { background: rgba(255,255,255,.16); } button.round:active { transform: scale(.92); }
+button.round.main { background: rgba(255,255,255,.92); color: #12161f; } button.round.main:hover { background: #fff; } button.round.main:disabled { background: rgba(255,255,255,.16); color: rgba(255,255,255,.5); }
+button.round.tiny { min-width: 28px; min-height: 28px; }
+button.quiet { opacity: 0; transition: opacity 180ms; } .answer:hover button.quiet, button.quiet:focus-visible { opacity: .8; }
+button.chip { border-radius: 99px; padding: 5px 16px; min-height: 24px; font-weight: 600; color: #fff; background: rgba(255,255,255,.12); border: none; box-shadow: inset 0 1px 0 rgba(255,255,255,.22); transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.chip:hover { background: rgba(255,255,255,.22); } button.chip.tall { padding: 9px 16px; } button.chip.bad { color: #ffa298; }
+button.go { border-radius: 99px; padding: 8px 22px; min-height: 26px; font-weight: 700; background: rgba(255,255,255,.92); color: #12161f; border: none; box-shadow: none; transition: background 220ms, transform 380ms cubic-bezier(.3,1.6,.5,1); }
+button.go:hover { background: #fff; } button.go:active, button.chip:active { transform: scale(.96); }
+.chat entry.field, .sheet entry.field { border-radius: 99px; min-height: 36px; padding: 0 14px; background: rgba(255,255,255,.10); color: #fff; border: none; outline: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10); }
+.chat entry.field:focus-within { background: rgba(255,255,255,.17); box-shadow: inset 0 0 0 1px rgba(255,255,255,.34); }
+
+.talk { padding: 14px 22px 22px 22px; }
+.prose { line-height: 1.5; }
+.mine { background: rgba(255,255,255,.15); border-radius: 22px; padding: 10px 16px; line-height: 1.45; box-shadow: inset 0 1px 0 rgba(255,255,255,.18); }
+.quote { padding-left: 14px; border-left: 3px solid rgba(255,255,255,.35); color: rgba(255,255,255,.8); }
+.code { background: rgba(8,11,19,.50); border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10); }
+.codehead { padding: 5px 6px 0 16px; } .codebody > viewport > label, .mono { font-family: "JetBrainsMono Nerd Font", "Adwaita Mono", monospace; font-size: 13.5px; line-height: 1.45; } .codebody .mono { padding: 4px 16px 14px 16px; }
+.table { background: rgba(255,255,255,.06); border-radius: 16px; } .cell { padding: 8px 14px; border-top: 1px solid rgba(255,255,255,.09); } .cell.first { border-top: none; }
+.rule { background: rgba(255,255,255,.16); min-height: 1px; margin: 6px 0; }
+.shot { border-radius: 16px; }
+.error { background: rgba(255,120,105,.15); border-radius: 18px; padding: 13px 16px; box-shadow: inset 0 0 0 1px rgba(255,160,150,.25); }
+.below { padding: 0 16px 16px 16px; }
+.composer { background: rgba(20,26,42,.42); border-radius: 27px; padding: 8px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.16), inset 0 1px 0 rgba(255,255,255,.34), 0 10px 30px rgba(0,8,30,.24); }
+.input { font-size: 15.5px; caret-color: #fff; } .hint { color: rgba(255,255,255,.55); font-size: 15.5px; }
+.pinned { padding: 2px 4px 8px 4px; } .pin { background: rgba(255,255,255,.10); border-radius: 16px; padding: 5px 6px 5px 8px; } .pin .shot { border-radius: 10px; }
+
+popover.menu > contents { background: rgba(24,30,46,.96); color: #fff; border: none; border-radius: 20px; padding: 6px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), inset 0 1px 0 rgba(255,255,255,.30), 0 14px 40px rgba(0,8,30,.42); }
+popover.menu button.line, .float button.line { padding: 7px 14px; }
+dialog.sheet sheet, .sheet > floating-sheet > sheet, .sheet > bottom-sheet > sheet { background: rgba(24,30,46,.97); color: #fff; border-radius: 26px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.14), 0 20px 60px rgba(0,8,30,.5); }
+.sheetbody { padding: 14px 16px 18px 20px; }
+.chat toast { background: rgba(24,29,43,.95); color: #fff; border-radius: 99px; margin-bottom: 96px; }
+.chat scrollbar, .chat scrollbar > range, .chat scrollbar > range > trough { background: none; border: none; box-shadow: none; }
+.chat scrollbar, .chat scrollbar > range, .chat scrollbar > range > trough { outline: none; min-width: 0; min-height: 0; padding: 0; margin: 0; }
+.chat scrollbar.vertical { padding: 6px 4px; } .chat scrollbar.horizontal { padding: 0 14px 4px 14px; }
+.chat scrollbar > range > trough > slider, .chat scrollbar.overlay-indicator:not(.dragging):not(.hovering) > range > trough > slider { margin: 0; border: none; outline: none; border-radius: 99px; background: rgba(255,255,255,.42); transition: background 200ms; }
+.chat scrollbar.vertical > range > trough > slider { min-width: 5px; min-height: 40px; } .chat scrollbar.horizontal > range > trough > slider { min-height: 5px; min-width: 40px; }
+.chat scrollbar.hovering > range > trough > slider, .chat scrollbar.dragging > range > trough > slider { background: rgba(255,255,255,.7); }
+/* one line of text must not be stretched by the scrollbar it does not need yet */
+.chat .field-box scrollbar.vertical { padding: 4px; } .chat .field-box scrollbar.vertical > range > trough > slider { min-height: 16px; }
+
+.work { background: rgba(255,255,255,.045); box-shadow: inset 1px 0 0 rgba(255,255,255,.08); }
+.grip:hover { background: linear-gradient(to right, rgba(255,255,255,.28), transparent); }
+.workhead { padding: 10px 12px 8px 20px; min-height: 40px; } .tabs { padding: 0 14px 10px 14px; }
+.tab { border-radius: 99px; background: rgba(255,255,255,.07); padding-right: 3px; } .tab.on { background: rgba(255,255,255,.19); box-shadow: inset 0 1px 0 rgba(255,255,255,.2); }
+button.tabname { background: none; border: none; box-shadow: none; color: #fff; font-weight: 400; padding: 5px 4px 5px 12px; min-height: 22px; border-radius: 99px; } .tab:hover { background: rgba(255,255,255,.14); } .tab button.tiny { min-width: 24px; min-height: 24px; }
+.stage { margin: 0 14px; border-radius: 20px; background: rgba(8,11,19,.36); box-shadow: inset 0 0 0 1px rgba(255,255,255,.09); }
+.pages { padding: 14px; } .page { border-radius: 6px; box-shadow: 0 4px 18px rgba(0,8,30,.35); } .paper { padding: 22px 24px; } .files { padding: 8px; } .empty { padding: 30px; }
+.workfoot { padding: 9px 14px 14px 20px; min-height: 36px; }
+.chat .source, .chat .source > text, .chat .source gutter, .chat .source > border { background: none; background-color: transparent; } .chat .source { font-family: "JetBrainsMono Nerd Font", "Adwaita Mono", monospace; font-size: 13px; }
+.film { border-radius: 20px; }
+
+@keyframes breathe { 0%, 100% { transform: scale(.62); opacity: .65; } 50% { transform: scale(1); opacity: 1; } }
+.dot { min-width: 13px; min-height: 13px; border-radius: 99px; background: #fff; animation: breathe 1.25s ease-in-out infinite; } .step .dot, .chats .dot, .card .dot { min-width: 9px; min-height: 9px; }
+.note { min-height: 22px; }
+.segments { background: rgba(255,255,255,.08); border-radius: 99px; padding: 2px; box-shadow: none; }
+button.segment { background: none; border: none; box-shadow: none; color: rgba(255,255,255,.72); font-weight: 600; font-size: 13px; border-radius: 99px; padding: 2px 13px; min-height: 22px; transition: background 200ms, color 200ms; }
+button.segment:hover { color: #fff; } button.segment.on { background: rgba(255,255,255,.20); color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.24); }
+.tools { padding: 7px 3px 1px 3px; } button.tool { padding: 3px 12px; min-height: 24px; background: rgba(255,255,255,.07); } button.tool.danger { background: rgba(255,170,90,.20); color: #ffcf9a; }
+.step { border-radius: 14px; } button.stephead { padding: 5px 10px; border-radius: 12px; min-height: 22px; } .steps { background: rgba(255,255,255,.045); border-radius: 16px; padding: 4px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.07); }
+.monoline { font-family: "JetBrainsMono Nerd Font", "Adwaita Mono", monospace; font-size: 12px; } .stepbody { padding: 4px 8px 10px 34px; }
+.framed { border-radius: 13px; } .framed .mono { padding: 9px 13px; font-size: 12.5px; }
+.card { background: rgba(255,255,255,.075); border-radius: 20px; padding: 14px 17px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.11), inset 0 1px 0 rgba(255,255,255,.18); } .card.ask { box-shadow: inset 0 0 0 1.5px rgba(153,203,255,.55); }
+.ring { min-width: 9px; min-height: 9px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.45); }
+button.small-go { padding: 5px 17px; min-height: 24px; } button.filechip { padding: 3px 12px; font-weight: 400; } flowboxchild { padding: 0; background: none; }
+.wait { background: rgba(153,203,255,.25); color: #cfe6ff; }
+.chat checkbutton.option { padding: 5px 6px; border-radius: 12px; } .chat checkbutton.option:hover { background: rgba(255,255,255,.08); }
+.slashlist { padding: 6px 6px 8px 6px; } .slashhead { padding: 9px 12px 4px 12px; }
+.slash button.line { padding: 6px 14px 6px 8px; border-radius: 16px; } .slash button.line:hover { background: none; } .slash button.line.on { background: rgba(255,255,255,.13); }
+.tile { border-radius: 10px; color: #fff; background: rgba(255,255,255,.12); } 
+.slashfoot { padding: 11px 20px 13px 20px; min-height: 52px; background: rgba(255,255,255,.05); border-top: 1px solid rgba(255,255,255,.09); border-radius: 0 0 24px 24px; }
+.dotface { background: linear-gradient(160deg, #ffb27a, #f0709c 60%, #a56ee8); }
+.agent { background: rgba(255,255,255,.065); border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.10), inset 0 1px 0 rgba(255,255,255,.16); } button.agenthead { padding: 9px 14px 9px 10px; border-radius: 18px; } .agentbody { padding: 2px 14px 14px 14px; } .agent .dot { min-width: 10px; min-height: 10px; }
+.agent0 { background: linear-gradient(160deg, #7f8cf5, #4e5bcf); } .agent1 { background: linear-gradient(160deg, #35b6b0, #15817f); } .agent2 { background: linear-gradient(160deg, #e59a5b, #bd6a2a); } .agent3 { background: linear-gradient(160deg, #d77bb4, #a34a85); } .agent4 { background: linear-gradient(160deg, #74b45c, #457f33); }
+.sidefoot { padding: 9px 18px 13px 18px; border-top: 1px solid rgba(255,255,255,.07); min-height: 30px; }
+.ringbutton { transition: transform 320ms cubic-bezier(.3,1.6,.5,1); } .ringbutton:hover { transform: scale(1.22); }
+.usagecard .rule { margin: 1px 0; } button.manage { margin: -3px -8px 0 -8px; padding: 7px 8px; border-radius: 12px; }
+/* menus of glass, the blur behind them comes from glass.py */
+.float { background: linear-gradient(rgba(38,46,68,.62), rgba(24,30,46,.66)); color: #fff; border-radius: 22px; padding: 6px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.15), inset 0 1px 0 rgba(255,255,255,.36); }
+.float.slash { padding: 0; border-radius: 24px; } .float.usage { padding: 14px 16px 8px 16px; min-width: 250px; } .usagecard .rule { margin: 1px 0; }
+.tile.violet { background: linear-gradient(160deg, #a08cf5, #6a55d0); } .tile.blue { background: linear-gradient(160deg, #5aaef0, #2a6fc0); } .tile.teal { background: linear-gradient(160deg, #3fc2bb, #17827f); } .tile.pink { background: linear-gradient(160deg, #ef85b4, #b9487f); }
+.tile.orange { background: linear-gradient(160deg, #f3a55c, #c8691f); } .tile.green { background: linear-gradient(160deg, #57c785, #23854f); } .tile.red { background: linear-gradient(160deg, #f0806f, #bf3f33); } .tile.gray { background: linear-gradient(160deg, #8d97aa, #566074); }
+.dotpage { margin: 0 6px 6px 6px; border-radius: 14px; }
+.contextchip { padding: 3px 11px; min-height: 24px; border-radius: 99px; background: rgba(255,255,255,.08); }
