@@ -31,6 +31,6 @@ Needs [Claude Code](https://claude.com/claude-code) for Claude accounts and `cod
 `python3 -m lunoriychat.limits` prints what is left of every account as JSON; [Lunoriy Deck](https://github.com/Lunoriy/lunoriy-deck) shows it on a Stream Deck.
 
 ## For developers
-[PROTOCOL.md](PROTOCOL.md) describes how the window talks to a service. Tests: `tests/test_parts.py`, `tests/ui.py <folder>`, `tests/ui_code.py <folder>`, `tests/smooth.py` for the motion of the slider (stand-ins, no account needed).
+[PROTOCOL.md](PROTOCOL.md) describes how the window talks to a service.
 
 MIT, see [LICENSE](LICENSE). Not affiliated with Anthropic or OpenAI; names and logos belong to their owners.
